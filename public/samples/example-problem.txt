@@ -1,0 +1,28 @@
+STAT 6100 - Problem Set 3
+Due: November 15, 2024
+
+Problem 1
+Let X₁, X₂, ..., Xₙ be a random sample from a population with mean μ and variance σ² < ∞.
+
+(a) Show that the sample mean X̄ = (1/n)Σᵢ₌₁ⁿ Xᵢ is an unbiased estimator of μ.
+
+(b) Derive the variance of X̄.
+
+Problem 2
+A researcher wants to estimate the proportion p of voters who support a policy. She collects a random sample of 100 voters and finds that 60 support the policy.
+
+(a) Find the maximum likelihood estimator for p.
+
+(b) Compute the 95% confidence interval for p.
+
+(c) Interpret the result in the context of the problem.
+
+Problem 3
+Suppose Y₁, Y₂, ..., Yₙ ~ Exponential(λ) with pdf f(y|λ) = λe^(-λy) for y > 0.
+
+(a) Find the method of moments estimator for λ.
+
+(b) Find the maximum likelihood estimator for λ.
+
+(c) Are these estimators consistent? Justify your answer.
+

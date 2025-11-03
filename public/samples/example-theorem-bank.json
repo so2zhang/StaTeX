@@ -1,0 +1,40 @@
+{
+  "theorems": [
+    {
+      "key": "LLN",
+      "statement": "Let X₁, X₂, ..., Xₙ be a sequence of i.i.d. random variables with E[|X₁|] < ∞. Then X̄_n → μ almost surely as n → ∞, where μ = E[X₁].",
+      "common_names": ["Law of Large Numbers", "LLN", "strong law"],
+      "source": "Casella & Berger",
+      "label": "Thm 5.5.9"
+    },
+    {
+      "key": "CLT",
+      "statement": "Let X₁, X₂, ..., Xₙ be a sequence of i.i.d. random variables with E[X₁] = μ and Var(X₁) = σ² < ∞. Then √n(X̄_n - μ) → N(0, σ²) in distribution as n → ∞.",
+      "common_names": ["Central Limit Theorem", "CLT"],
+      "source": "Casella & Berger",
+      "label": "Thm 5.5.14"
+    },
+    {
+      "key": "UMVUE",
+      "statement": "Let T be a complete sufficient statistic for a parameter θ, and let φ(T) be a function of T. If E[φ(T)] = θ, then φ(T) is the unique minimum variance unbiased estimator (UMVUE) of θ.",
+      "common_names": ["Rao-Blackwell", "UMVUE", "Lehmann-Scheffé"],
+      "source": "Casella & Berger",
+      "label": "Thm 7.3.23"
+    },
+    {
+      "key": "MLE_consistency",
+      "statement": "Under regularity conditions, the MLE θ̂_n is consistent and asymptotically normal: √n(θ̂_n - θ₀) → N(0, I(θ₀)⁻¹) in distribution, where I(θ) is the Fisher information matrix.",
+      "common_names": ["MLE asymptotics", "MLE consistency"],
+      "source": "Casella & Berger",
+      "label": "Thm 10.1.12"
+    },
+    {
+      "key": "Cramer_Rao",
+      "statement": "Let X₁, X₂, ..., Xₙ be a random sample from f(x|θ), and let T be an unbiased estimator of τ(θ). Under regularity conditions, Var(T) ≥ [τ'(θ)]² / [nI(θ)], where I(θ) is the Fisher information per observation.",
+      "common_names": ["Cramér-Rao bound", "CRLB", "Information inequality"],
+      "source": "Casella & Berger",
+      "label": "Thm 7.3.9"
+    }
+  ]
+}
+

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "priority": [
+    "feedback",
+    "explicit_user_overrides",
+    "recent_references",
+    "older_references"
+  ],
+  "header": {
+    "problem_label_pattern": "Prob. {n}({part})",
+    "bold_headers": true,
+    "section_spacing": "\n\n"
+  },
+  "answer_presentation": {
+    "final_answer_wrap": "\\boxed{${expr}}",
+    "summary_section": true
+  },
+  "theorem_citations": {
+    "format": "(By {source}, Thm {id})",
+    "preferred_sources": ["Casella & Berger", "Textbook"],
+    "always_cite": ["CLT"]
+  },
+  "language": {
+    "formality": "high",
+    "transitions": ["Since", "Therefore", "Thus", "Hence"],
+    "preferred_terms": {
+      "pmf": "pmf",
+      "pdf": "pdf",
+      "expectation": "\\mathbb{E}"
+    }
+  },
+  "notation": {
+    "E": "\\mathbb{E}",
+    "Var": "\\operatorname{Var}",
+    "Cov": "\\operatorname{Cov}",
+    "indicator": "\\mathbf{1}",
+    "argmax": "\\operatorname*{argmax}",
+    "argmin": "\\operatorname*{argmin}",
+    "P": "\\mathbb{P}"
+  },
+  "equation_format": {
+    "align_env": true,
+    "number_equations": true
+  },
+  "overrides": {}
+}
+
